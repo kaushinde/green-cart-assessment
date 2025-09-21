@@ -1,0 +1,12 @@
+[
+  { "routeId": "ROUTE1", "distanceKm": 25, "trafficLevel": "High", "baseTimeMinutes": 125 },
+  { "routeId": "ROUTE2", "distanceKm": 12, "trafficLevel": "High", "baseTimeMinutes": 48 },
+  { "routeId": "ROUTE3", "distanceKm": 6,  "trafficLevel": "Low",  "baseTimeMinutes": 18 },
+  { "routeId": "ROUTE4", "distanceKm": 15, "trafficLevel": "Medium","baseTimeMinutes": 60 },
+  { "routeId": "ROUTE5", "distanceKm": 7,  "trafficLevel": "Low",  "baseTimeMinutes": 35 },
+  { "routeId": "ROUTE6", "distanceKm": 15, "trafficLevel": "Low",  "baseTimeMinutes": 75 },
+  { "routeId": "ROUTE7", "distanceKm": 20, "trafficLevel": "Medium","baseTimeMinutes": 100 },
+  { "routeId": "ROUTE8", "distanceKm": 19, "trafficLevel": "Low",  "baseTimeMinutes": 76 },
+  { "routeId": "ROUTE9", "distanceKm": 9,  "trafficLevel": "Low",  "baseTimeMinutes": 45 },
+  { "routeId": "ROUTE10","distanceKm": 22, "trafficLevel": "High", "baseTimeMinutes": 88 }
+]

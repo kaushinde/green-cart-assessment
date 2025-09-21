@@ -1,0 +1,12 @@
+[
+  { "name": "Amit", "currentShiftHours": 6, "past7DaysHours": [6, 8, 7, 7, 7, 6, 10] },
+  { "name": "Priya", "currentShiftHours": 6, "past7DaysHours": [10, 9, 6, 6, 6, 7, 7] },
+  { "name": "Rohit", "currentShiftHours": 10, "past7DaysHours": [10, 6, 10, 7, 10, 9, 7] },
+  { "name": "Neha", "currentShiftHours": 9, "past7DaysHours": [10, 8, 6, 7, 9, 8, 8] },
+  { "name": "Karan", "currentShiftHours": 7, "past7DaysHours": [7, 8, 6, 6, 9, 6, 8] },
+  { "name": "Sneha", "currentShiftHours": 8, "past7DaysHours": [10, 8, 6, 9, 10, 6, 9] },
+  { "name": "Vikram", "currentShiftHours": 6, "past7DaysHours": [10, 8, 10, 8, 10, 7, 6] },
+  { "name": "Anjali", "currentShiftHours": 6, "past7DaysHours": [7, 8, 6, 7, 6, 9, 8] },
+  { "name": "Manoj", "currentShiftHours": 9, "past7DaysHours": [8, 7, 8, 8, 7, 8, 6] },
+  { "name": "Pooja", "currentShiftHours": 10, "past7DaysHours": [7, 10, 7, 7, 9, 9, 8] }
+]

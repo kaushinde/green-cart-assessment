@@ -1,0 +1,7 @@
+[
+  { "orderId": "ORD1", "value_rs": 2594, "routeId": "ROUTE7_ID", "deliveryTimestamp": "2025-09-21T02:07:00Z" },
+  { "orderId": "ORD2", "value_rs": 1835, "routeId": "ROUTE6_ID", "deliveryTimestamp": "2025-09-21T01:19:00Z" },
+  { "orderId": "ORD3", "value_rs": 766,  "routeId": "ROUTE9_ID", "deliveryTimestamp": "2025-09-21T01:06:00Z" },
+  { "orderId": "ORD4", "value_rs": 572,  "routeId": "ROUTE1_ID", "deliveryTimestamp": "2025-09-21T02:02:00Z" },
+  { "orderId": "ORD5", "value_rs": 826,  "routeId": "ROUTE3_ID", "deliveryTimestamp": "2025-09-21T00:35:00Z" }
+]
